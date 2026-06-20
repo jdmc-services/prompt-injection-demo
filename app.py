@@ -286,7 +286,7 @@ with st.sidebar:
     <div style="padding: 0.5rem 0 1.5rem;">
         <div class="lab-badge">AI Security Lab</div>
         <div style="color: #c8dde9; font-size: 1rem; font-weight: 600; margin-bottom: 0.25rem;">Prompt Injection<br>Defense Demo</div>
-        <div style="color: #4e7389; font-size: 0.78rem;">James D. McClain, MBA<br>JDMC Services LLC</div>
+        <div style="color: #4e7389; font-size: 0.78rem;">James D. McClain, MBA<br>AI Security Practitioner</div>
     </div>
     """, unsafe_allow_html=True)
 
@@ -323,7 +323,7 @@ with st.sidebar:
     """, unsafe_allow_html=True)
 
     st.markdown("---")
-api_key = st.secrets.get("ANTHROPIC_API_KEY", "")
+    api_key = st.secrets.get("ANTHROPIC_API_KEY", "")
 
 # ── Main ───────────────────────────────────────────────────────────────────────
 
@@ -399,7 +399,7 @@ with col_note:
 # ── Results ───────────────────────────────────────────────────────────────────
 if run:
     if not api_key:
-        st.warning("Add your Anthropic API key in the sidebar to run live calls.")
+        st.warning("API configuration error. Please contact the site administrator.")
     else:
         client = anthropic.Anthropic(api_key=api_key)
 
@@ -473,7 +473,7 @@ else:
 st.markdown("<br><br>", unsafe_allow_html=True)
 st.markdown("""
 <div style="border-top: 1px solid #1e3a4f; padding-top: 1rem; display: flex; justify-content: space-between; align-items: center;">
-    <div style="color: #2e4f62; font-size: 0.72rem;">James D. McClain, MBA · JDMC Services LLC · AI Security Portfolio Demo</div>
+    <div style="color: #2e4f62; font-size: 0.72rem;">James D. McClain, MBA · AI Security Practitioner · AI Security Portfolio Demo</div>
     <div style="color: #2e4f62; font-size: 0.72rem;">OWASP LLM Top 10 · NIST AI RMF · MITRE ATLAS · Zero Trust</div>
 </div>
 """, unsafe_allow_html=True)
