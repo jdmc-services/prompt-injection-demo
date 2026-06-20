@@ -323,8 +323,7 @@ with st.sidebar:
     """, unsafe_allow_html=True)
 
     st.markdown("---")
-    api_key = st.text_input("Anthropic API Key", type="password", placeholder="sk-ant-...")
-    st.caption("Key used only for live AI calls in this session.")
+api_key = st.secrets.get("ANTHROPIC_API_KEY", "")
 
 # ── Main ───────────────────────────────────────────────────────────────────────
 
