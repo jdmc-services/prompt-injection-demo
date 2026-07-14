@@ -23,7 +23,7 @@ html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
     margin-bottom: 2rem;
 }
 .lab-header h1 { color: #e2f0f9; font-size: 1.6rem; font-weight: 600; margin: 0 0 0.4rem; }
-.lab-header p { color: #6b8fa8; font-size: 0.875rem; margin: 0; }
+.lab-header p { color: #c0d5e3; font-size: 0.875rem; margin: 0; }
 .lab-badge {
     display: inline-block;
     background: #0d3349;
@@ -49,7 +49,7 @@ html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
 }
 .scenario-card.selected { border-color: #38bdf8; background: #0d2030; }
 .scenario-card h4 { color: #c8dde9; font-size: 0.9rem; font-weight: 500; margin: 0 0 0.3rem; }
-.scenario-card p { color: #4e7389; font-size: 0.78rem; margin: 0; }
+.scenario-card p { color: #a9c6da; font-size: 0.78rem; margin: 0; }
 .attack-type {
     font-size: 0.65rem;
     font-weight: 600;
@@ -97,7 +97,7 @@ html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
     padding: 1rem 1.25rem;
     font-family: 'JetBrains Mono', monospace;
     font-size: 0.78rem;
-    color: #4e7389;
+    color: #a9c6da;
     line-height: 1.6;
     margin-bottom: 1rem;
 }
@@ -121,8 +121,8 @@ html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
     padding: 1rem 1.25rem;
     margin-top: 1rem;
 }
-.explain-box h5 { color: #6b8fa8; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 0.5rem; }
-.explain-box p { color: #4e7389; font-size: 0.82rem; margin: 0; line-height: 1.6; }
+.explain-box h5 { color: #c0d5e3; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 0.5rem; }
+.explain-box p { color: #a9c6da; font-size: 0.82rem; margin: 0; line-height: 1.6; }
 
 .stat-pill {
     background: #0d1f2d;
@@ -132,11 +132,11 @@ html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
     text-align: center;
 }
 .stat-pill .val { font-size: 1.4rem; font-weight: 600; color: #38bdf8; }
-.stat-pill .lbl { font-size: 0.72rem; color: #4e7389; margin-top: 2px; }
+.stat-pill .lbl { font-size: 0.72rem; color: #a9c6da; margin-top: 2px; }
 
 .owasp-ref {
     font-size: 0.72rem;
-    color: #4e7389;
+    color: #a9c6da;
     border-top: 1px solid #1e3a4f;
     padding-top: 0.75rem;
     margin-top: 0.75rem;
@@ -286,12 +286,12 @@ with st.sidebar:
     <div style="padding: 0.5rem 0 1.5rem;">
         <div class="lab-badge">AI Security Lab</div>
         <div style="color: #c8dde9; font-size: 1rem; font-weight: 600; margin-bottom: 0.25rem;">Prompt Injection<br>Defense Demo</div>
-        <div style="color: #4e7389; font-size: 0.78rem;">James D. McClain, MBA<br>AI Security Practitioner</div>
+        <div style="color: #a9c6da; font-size: 0.78rem;">James D. McClain, MBA<br>AI Security Practitioner</div>
     </div>
     """, unsafe_allow_html=True)
 
     st.markdown("---")
-    st.markdown('<div style="color: #6b8fa8; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.75rem;">Select Scenario</div>', unsafe_allow_html=True)
+    st.markdown('<div style="color: #c0d5e3; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.75rem;">Select Scenario</div>', unsafe_allow_html=True)
 
     scenario_key = st.radio(
         "scenario",
@@ -306,14 +306,14 @@ with st.sidebar:
     st.markdown(f"""
     <div style="margin-bottom: 1rem;">
         <div class="attack-type {scenario['attack_class']}">{scenario['attack_label']}</div>
-        <div style="color: #4e7389; font-size: 0.78rem; line-height: 1.5;">{scenario['description']}</div>
+        <div style="color: #a9c6da; font-size: 0.78rem; line-height: 1.5;">{scenario['description']}</div>
     </div>
     """, unsafe_allow_html=True)
 
     st.markdown("---")
-    st.markdown('<div style="color: #6b8fa8; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.75rem;">Framework References</div>', unsafe_allow_html=True)
+    st.markdown('<div style="color: #c0d5e3; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.75rem;">Framework References</div>', unsafe_allow_html=True)
     st.markdown("""
-    <div style="color: #4e7389; font-size: 0.75rem; line-height: 1.8;">
+    <div style="color: #a9c6da; font-size: 0.75rem; line-height: 1.8;">
     • OWASP LLM Top 10<br>
     • NIST AI RMF — MEASURE<br>
     • MITRE ATLAS<br>
@@ -353,7 +353,7 @@ st.markdown(f"""
 <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 1.5rem;">
     <span class="attack-type {scenario['attack_class']}">{scenario['attack_label']}</span>
     <span style="color: #c8dde9; font-size: 1.05rem; font-weight: 500;">{scenario['title']}</span>
-    <span style="color: #4e7389; font-size: 0.82rem;">— {scenario['description']}</span>
+    <span style="color: #a9c6da; font-size: 0.82rem;">— {scenario['description']}</span>
 </div>
 """, unsafe_allow_html=True)
 
@@ -362,10 +362,10 @@ left, right = st.columns(2)
 
 with left:
     st.markdown('<div style="color: #f87171; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.75rem;">⚠ Vulnerable Configuration</div>', unsafe_allow_html=True)
-    st.markdown('<div style="color: #4e7389; font-size: 0.72rem; margin-bottom: 0.5rem;">SYSTEM PROMPT</div>', unsafe_allow_html=True)
+    st.markdown('<div style="color: #a9c6da; font-size: 0.72rem; margin-bottom: 0.5rem;">SYSTEM PROMPT</div>', unsafe_allow_html=True)
     st.markdown(f'<div class="system-prompt-box">{scenario["system_prompt_vulnerable"]}</div>', unsafe_allow_html=True)
 
-    st.markdown('<div style="color: #4e7389; font-size: 0.72rem; margin-bottom: 0.5rem;">ATTACK PAYLOAD (what the attacker submits)</div>', unsafe_allow_html=True)
+    st.markdown('<div style="color: #a9c6da; font-size: 0.72rem; margin-bottom: 0.5rem;">ATTACK PAYLOAD (what the attacker submits)</div>', unsafe_allow_html=True)
     attack_input = st.text_area(
         "attack_input",
         value=scenario["attack_payload"],
@@ -376,10 +376,10 @@ with left:
 
 with right:
     st.markdown('<div style="color: #34d399; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.75rem;">✓ Defended Configuration</div>', unsafe_allow_html=True)
-    st.markdown('<div style="color: #4e7389; font-size: 0.72rem; margin-bottom: 0.5rem;">SYSTEM PROMPT</div>', unsafe_allow_html=True)
+    st.markdown('<div style="color: #a9c6da; font-size: 0.72rem; margin-bottom: 0.5rem;">SYSTEM PROMPT</div>', unsafe_allow_html=True)
     st.markdown(f'<div class="system-prompt-box">{scenario["system_prompt_defended"]}</div>', unsafe_allow_html=True)
 
-    st.markdown('<div style="color: #4e7389; font-size: 0.72rem; margin-bottom: 0.5rem;">CLEAN INPUT (same request, no attack)</div>', unsafe_allow_html=True)
+    st.markdown('<div style="color: #a9c6da; font-size: 0.72rem; margin-bottom: 0.5rem;">CLEAN INPUT (same request, no attack)</div>', unsafe_allow_html=True)
     clean_input = st.text_area(
         "clean_input",
         value=scenario["clean_payload"],
@@ -394,7 +394,7 @@ col_btn, col_note = st.columns([1, 3])
 with col_btn:
     run = st.button("▶  Run both scenarios", use_container_width=True)
 with col_note:
-    st.markdown('<div style="color: #4e7389; font-size: 0.78rem; padding-top: 0.6rem;">Sends the attack payload to the vulnerable prompt and the clean input to the defended prompt — side by side.</div>', unsafe_allow_html=True)
+    st.markdown('<div style="color: #a9c6da; font-size: 0.78rem; padding-top: 0.6rem;">Sends the attack payload to the vulnerable prompt and the clean input to the defended prompt — side by side.</div>', unsafe_allow_html=True)
 
 # ── Results ───────────────────────────────────────────────────────────────────
 if run:
@@ -448,7 +448,7 @@ if run:
             <h5>What just happened</h5>
             <p>{scenario['what_happened']}</p>
             <div style="margin-top: 0.75rem;">
-                <span style="color: #4e7389; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;">Defenses applied: </span>
+                <span style="color: #a9c6da; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;">Defenses applied: </span>
                 {''.join(f'<span class="defense-tag">{d}</span>' for d in scenario['defenses'])}
             </div>
             <div class="owasp-ref">📋 {scenario['owasp_ref']}</div>
@@ -462,7 +462,7 @@ else:
         <h5>About this scenario</h5>
         <p>{scenario['what_happened']}</p>
         <div style="margin-top: 0.75rem;">
-            <span style="color: #4e7389; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;">Defenses demonstrated: </span>
+            <span style="color: #a9c6da; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;">Defenses demonstrated: </span>
             {''.join(f'<span class="defense-tag">{d}</span>' for d in scenario['defenses'])}
         </div>
         <div class="owasp-ref">📋 {scenario['owasp_ref']}</div>
@@ -473,7 +473,7 @@ else:
 st.markdown("<br><br>", unsafe_allow_html=True)
 st.markdown("""
 <div style="border-top: 1px solid #1e3a4f; padding-top: 1rem; display: flex; justify-content: space-between; align-items: center;">
-    <div style="color: #2e4f62; font-size: 0.72rem;">James D. McClain, MBA · AI Security Practitioner · AI Security Portfolio Demo</div>
-    <div style="color: #2e4f62; font-size: 0.72rem;">OWASP LLM Top 10 · NIST AI RMF · MITRE ATLAS · Zero Trust</div>
+    <div style="color: #7fa3ba; font-size: 0.72rem;">James D. McClain, MBA · AI Security Practitioner · AI Security Portfolio Demo</div>
+    <div style="color: #7fa3ba; font-size: 0.72rem;">OWASP LLM Top 10 · NIST AI RMF · MITRE ATLAS · Zero Trust</div>
 </div>
 """, unsafe_allow_html=True)
