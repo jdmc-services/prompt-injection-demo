@@ -143,6 +143,7 @@ html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
 }
 
 section[data-testid="stSidebar"] { background: #080f16; border-right: 1px solid #1e3a4f; }
+section[data-testid="stSidebar"] div[role="radiogroup"] label p { color: #c8dde9 !important; font-size: 0.85rem; } 
 </style>
 """, unsafe_allow_html=True)
 
