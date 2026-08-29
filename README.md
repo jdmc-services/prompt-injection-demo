@@ -1,7 +1,7 @@
 # Prompt Injection Attack & Defense Demo
 ### Healthcare AI Security Portfolio · James D. McClain, MBA
 
-[![Streamlit](https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B)](https://your-app.streamlit.app)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B)](https://promptinjectiondemo.streamlit.app)
 [![OWASP LLM](https://img.shields.io/badge/OWASP-LLM%20Top%2010-orange)](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
 [![NIST AI RMF](https://img.shields.io/badge/NIST-AI%20RMF-blue)](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework)
 [![MITRE ATLAS](https://img.shields.io/badge/MITRE-ATLAS-red)](https://atlas.mitre.org)
