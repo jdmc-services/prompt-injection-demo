@@ -70,8 +70,13 @@ Configure `ANTHROPIC_API_KEY` through Streamlit secrets outside version control.
 ## Author
 
 **James D. McClain, MBA**  
-Healthcare IT & AI Security Practitioner · JDMC Services LLC  
-[jdmcservices.com](https://jdmcservices.com)
+Enterprise Technology Leader & Educator  
+Infrastructure · Cybersecurity · Responsible AI · Workforce Development
+
+[Connect on LinkedIn](https://www.linkedin.com/in/jdmcclain/)  
+[Explore my Technology Portfolio & Learning Lab](https://github.com/jdmc-services)
+
+For professional opportunities, advisory inquiries, educational partnerships, or mentoring, please send me a direct message on LinkedIn.
 
 ---
 
