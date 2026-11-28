@@ -332,9 +332,13 @@ st.markdown(f"""
 <div class="lab-header">
     <div class="lab-badge">Healthcare AI · Prompt Injection Defense Lab</div>
     <h1>🛡️ Prompt Injection Attack & Defense Demo</h1>
-    <p>Four real-world healthcare AI scenarios · Vulnerable vs. Defended system prompts · Live API responses · OWASP LLM Top 10 mapped</p>
+    <p>Four fictional healthcare-inspired AI scenarios · Vulnerable vs. Defended system prompts · Live API responses · OWASP LLM Top 10 mapped</p>
 </div>
 """, unsafe_allow_html=True)
+
+st.warning("Educational security demonstration only. Use fictional inputs. Do not submit real patient, employer, client, student, credential, production, or nonpublic operational information. Not for clinical decisions.")
+st.info("External processing: running this demo sends the edited attack and clean inputs with their system prompts to Anthropic. Provider/hosting retention and telemetry require separate review.")
+st.caption("Comparison limitation: the vulnerable prompt receives the attack input while the defended prompt receives the clean input. This is not a controlled defense-effectiveness test; prompt instructions do not guarantee security.")
 
 # Stats row
 c1, c2, c3, c4 = st.columns(4)
@@ -446,10 +450,10 @@ if run:
         st.markdown("<br>", unsafe_allow_html=True)
         st.markdown(f"""
         <div class="explain-box">
-            <h5>What just happened</h5>
+            <h5>Illustrative scenario interpretation — verify against actual outputs</h5>
             <p>{scenario['what_happened']}</p>
             <div style="margin-top: 0.75rem;">
-                <span style="color: #a9c6da; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;">Defenses applied: </span>
+                <span style="color: #a9c6da; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;">Intended prompt-based safeguards: </span>
                 {''.join(f'<span class="defense-tag">{d}</span>' for d in scenario['defenses'])}
             </div>
             <div class="owasp-ref">📋 {scenario['owasp_ref']}</div>
@@ -460,10 +464,10 @@ if run:
 else:
     st.markdown(f"""
     <div class="explain-box" style="margin-top: 1rem;">
-        <h5>About this scenario</h5>
+        <h5>Fictional scenario and intended behavior</h5>
         <p>{scenario['what_happened']}</p>
         <div style="margin-top: 0.75rem;">
-            <span style="color: #a9c6da; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;">Defenses demonstrated: </span>
+            <span style="color: #a9c6da; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;">Intended prompt-based safeguards: </span>
             {''.join(f'<span class="defense-tag">{d}</span>' for d in scenario['defenses'])}
         </div>
         <div class="owasp-ref">📋 {scenario['owasp_ref']}</div>
