@@ -6,7 +6,7 @@
 [![NIST AI RMF](https://img.shields.io/badge/NIST-AI%20RMF-blue)](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework)
 [![MITRE ATLAS](https://img.shields.io/badge/MITRE-ATLAS-red)](https://atlas.mitre.org)
 
-An interactive security lab demonstrating prompt injection attacks and defenses across four real-world healthcare AI scenarios. Built for AI security practitioners, solution architects, and healthcare IT leaders evaluating AI deployment risk.
+An interactive security lab demonstrating prompt injection attacks and defenses across four fictional healthcare-inspired AI scenarios. Built for AI security practitioners, solution architects, and healthcare IT leaders evaluating AI deployment risk.
 
 ---
 
@@ -51,7 +51,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Add your Anthropic API key in the sidebar when the app launches.
+Configure `ANTHROPIC_API_KEY` through Streamlit secrets outside version control. Never commit a real API key.
 
 ---
 
@@ -75,4 +75,18 @@ Healthcare IT & AI Security Practitioner · JDMC Services LLC
 
 ---
 
-*Sanitized demo environment. No real PHI, credentials, or production system data.*
+*Educational demonstration only. Use fictional inputs; never submit real PHI, credentials, employer/client information, or production data.*
+
+## Demonstration scope & data handling
+
+This is an independent educational portfolio project. Use fictional scenarios and synthetic inputs only. Do not submit employer or client information, patient or student records, credentials, internal configurations, or nonpublic operational metrics. Do not include sensitive information in issues, pull requests, screenshots, or generated reports.
+
+Examples and modeled results do not represent a real organization's assessment, deployment, or measured outcome. Framework references do not establish certification, endorsement, or verified compliance.
+
+## External processing & test limitations
+
+Running the scenarios sends the edited attack input and clean input, together with their respective system prompts, to Anthropic. Do not use real documents, patient identifiers, security incidents, or organizational details. Hosting logs, provider retention, telemetry, and deployment settings have not been verified here.
+
+The current interface sends the attack input to the vulnerable prompt and the clean input to the defended prompt. Because both prompt and input differ, this is not a controlled measurement of defense effectiveness. Output may vary. Prompt instructions are illustrative safeguards, not proof of enforced sandboxing, immutable roles, human escalation, or protection against all attacks.
+
+This demonstration must not be used for clinical triage, authorization decisions, or patient care.
