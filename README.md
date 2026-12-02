@@ -10,11 +10,21 @@ An interactive security lab demonstrating prompt injection attacks and defenses 
 
 ---
 
+## Start here
+
+**Audience:** AI security learners, architects and technology leaders. **Status:** Educational interface using fictional healthcare-inspired scenarios and an external AI service.
+
+1. Open the live demo using the badge above, or follow Run Locally below.
+2. Read the external-processing notice before submitting fictional input.
+3. Record the exact prompts, inputs and actual responses. Do not enter real records or secrets.
+
+**Comparison limitation:** The current application sends attack input to the vulnerable prompt and clean input to the defended prompt. Both variables differ, so the side-by-side display is not a controlled test of defense effectiveness. An identical-input comparison is a separate proposed application improvement; it is not implemented by this documentation update.
+
 ## What This Demos
 
 Four healthcare AI scenarios, each showing:
 - A **vulnerable system prompt** with no injection defenses
-- A **defended system prompt** with security controls applied
+- A **defended system prompt** illustrating instructional mitigations
 - A **live API call** showing how each configuration responds — side by side
 
 | Scenario | Attack Type | OWASP Ref |
@@ -33,6 +43,8 @@ Four healthcare AI scenarios, each showing:
 **Indirect Injection** — Instructions hidden in documents, emails, or database records the AI reads — not typed directly by the user. Particularly dangerous in RAG (Retrieval-Augmented Generation) architectures.
 
 **Defense Layers Applied:**
+
+The following are intended prompt behaviors, not verified security controls. The application does not independently enforce sandboxing, immutable roles or escalation workflows.
 - System prompt hardening with explicit instruction boundaries
 - Role immutability (persona cannot be overridden by user input)
 - Input sandboxing (retrieved content treated as untrusted data)
@@ -95,3 +107,14 @@ Running the scenarios sends the edited attack input and clean input, together wi
 The current interface sends the attack input to the vulnerable prompt and the clean input to the defended prompt. Because both prompt and input differ, this is not a controlled measurement of defense effectiveness. Output may vary. Prompt instructions are illustrative safeguards, not proof of enforced sandboxing, immutable roles, human escalation, or protection against all attacks.
 
 This demonstration must not be used for clinical triage, authorization decisions, or patient care.
+
+
+## Learning evidence and related labs
+
+Explain the difference between direct input and untrusted retrieved content. Identify the two changing variables in this demo and design a fair comparison with the same attack input, model and recorded settings. Label that comparison as proposed until actually run. Document one observed result, two controls that must be enforced outside the model, and one limitation. Do not claim a successful defense from a single response.
+
+- [Local defensive AI security lab](https://github.com/jdmc-services/ai-security-labs) for isolated practice.
+- [Technology Fluency](https://jdmc-services.github.io/technology-fluency-30-days/) for infrastructure, security and AI foundations.
+- [Portfolio evidence guide](https://jdmc-services.github.io/technology-fluency-30-days/guides/portfolio.html) for presenting your own work accurately.
+
+Built by JD McClain. Independent educational material. All examples remain synthetic; no application behavior, API configuration or deployment setting is changed by this documentation update.
