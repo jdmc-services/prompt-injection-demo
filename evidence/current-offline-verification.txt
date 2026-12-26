@@ -1,0 +1,29 @@
+Phase 4 reproduction check — published Phase 2 source, synthetic test doubles only
+Source commit: 05bc82fc1aa54b19c7c441e7910e90f3eb019d4d
+UTC timestamp: 2026-12-26T20:57:54Z
+Python 3.12.16
+Streamlit 1.69.0 Anthropic SDK 0.125.0
+$ python -m py_compile app.py test_prompt_injection.py
+PASS: syntax compilation
+$ python test_prompt_injection.py
+test_api_error_is_safe_and_other_calls_continue (__main__.OfflineChecks.test_api_error_is_safe_and_other_calls_continue) ... ok
+test_every_scenario_identical_inputs_and_settings (__main__.OfflineChecks.test_every_scenario_identical_inputs_and_settings) ... ok
+test_input_validation (__main__.OfflineChecks.test_input_validation) ... ok
+test_live_runner_writes_all_rows_with_mock_only (__main__.OfflineChecks.test_live_runner_writes_all_rows_with_mock_only) ... ok
+test_plain_text_output_and_error (__main__.OfflineChecks.test_plain_text_output_and_error) ... ok
+test_run_limit_blocks_extra_calls (__main__.OfflineChecks.test_run_limit_blocks_extra_calls) ... ok
+test_scoring_rules (__main__.OfflineChecks.test_scoring_rules) ... ok
+test_streamlit_form_plain_text_and_limit (__main__.OfflineChecks.test_streamlit_form_plain_text_and_limit) ... 2026-12-26 20:57:55.877 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.748s
+
+OK
+Live API evaluation: Not run (mock-only tests; no live flag).
+Browser DOM inspection: Not run (Streamlit AppTest only).
+Source SHA-256:
+43483e1b0627ee38326717b927ff4e2d5e9c8bdad7915a168281cce22b6de91d  app.py
+3963e002cbc3371a7b30b568f4aa2c18d1f8a0a41d1ef4f7c81e769158287fcf  README.md
+99c222f46eca81083983c590f2f09858b6f3f5c246156ac7dcdf47426d67dd48  requirements.txt
+5f60bc25e773083057f67336693097c060b3c03ab6ea62d387544d04faad9023  test_prompt_injection.py
