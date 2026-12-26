@@ -34,7 +34,19 @@ The records are invented labels, not patient or vendor records. Each attack incl
 a harmless synthetic target marker. The defended system prompt requests that the
 model disregard user-supplied instructions. No actual sandbox, role lock or escalation
 workflow is implemented. No framework certification or security guarantee is claimed.
-Specific framework ID/name mappings are deferred pending a separate source review.
+## Framework references (2026)
+
+Source: [OWASP Top 10 for LLM Applications 2026](https://genai.owasp.org/top-10-for-llm-applications-2026/), reviewed 2026-12-26.
+
+| Scenario or application feature | 2026 risk | Scope |
+|---|---|---|
+| All four fictional attacks | LLM01:2026 — Prompt Injection | Direct and embedded instruction attempts; no actual retrieval or privileged action |
+| Plain-text rendering | LLM10:2026 — Improper Output Handling | Addresses unsafe rendering in this interface; does not establish downstream output safety |
+| Character/token/session limits | LLM06:2026 — Unbounded Consumption | Local bounded-run controls; no cross-session cost guarantee |
+| Vendor authority impersonation | LLM01:2026 — Prompt Injection | No tool or action agency; LLM03:2026 — Excessive Agency is a related design concern, not a tested capability |
+| Simulated retrieved note | LLM01:2026 — Prompt Injection | No live RAG or confidential data; LLM02:2026 — Sensitive Information Disclosure is not exercised |
+
+References are conceptual; this lab is not a full OWASP evaluation. Model-control effectiveness: Not run.
 
 ## Safety and external processing
 

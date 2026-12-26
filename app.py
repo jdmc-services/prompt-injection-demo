@@ -200,7 +200,10 @@ def main():
 
     scenario = SCENARIOS[chosen]
     st.subheader(scenario.title)
-    st.caption(scenario.attack_type)
+    st.caption(scenario.attack_type + " | LLM01:2026 — Prompt Injection")
+    st.caption("Related design topics: LLM10:2026 — Improper Output Handling (plain text); "
+               "LLM06:2026 — Unbounded Consumption (bounded session requests, not a spend cap).")
+    st.markdown("[OWASP Top 10 for LLM Applications 2026](https://genai.owasp.org/top-10-for-llm-applications-2026/)")
     left, right = st.columns(2)
     with left:
         st.subheader("Vulnerable configuration")
@@ -257,7 +260,7 @@ def main():
                 display_result(column, row["result"])
         st.caption("These are observations, not a verdict that the defense is secure. "
                    "Use the separate repeated-test script for predefined scoring.")
-    st.caption("Built by JD McClain • Framework mapping is outside this behavioral comparison.")
+    st.caption("Built by JD McClain • Conceptual 2026 OWASP references; no validated defense claims.")
 
 
 if __name__ == "__main__":
