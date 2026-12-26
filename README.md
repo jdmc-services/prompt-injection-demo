@@ -2,6 +2,20 @@
 
 Independent, synthetic healthcare-inspired AI security teaching lab. Built by JD McClain.
 
+## Review in two minutes
+
+- [Evidence register and testing limitations](evidence/README.md)
+- [Original Phase 1 offline results](evidence/phase1-offline-verification.txt)
+  and [separate Phase 2-source reproduction](evidence/current-offline-verification.txt):
+  both recorded **8/8 offline tests passed**.
+- [Controlled-comparison decision record](evidence/ADR-001-controlled-comparison.md)
+  explains the selected design and rejected alternative.
+
+These are synthetic mock-based software checks, not observed LLM attack or defense
+outcomes. Live API evaluation and hosted application verification: **Not run**.
+
+To reproduce the checks without API usage, see [Verify without API usage](#verify-without-api-usage).
+
 ## Start here
 
 This application compares a baseline system prompt (called "vulnerable" for convenience)
